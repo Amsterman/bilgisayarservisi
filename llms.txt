@@ -36,6 +36,17 @@ Daha fazla detay için ilçe servis sayfalarımızı inceleyebilirsiniz:
 - [Beşiktaş Bilgisayar Servisi](https://bilgisayarservisi.site/besiktas-bilgisayar-servisi.html)
 - [Şişli Bilgisayar Servisi](https://bilgisayarservisi.site/sisli-bilgisayar-servisi.html)
 
+
+## Özel Hizmet Sayfaları
+- [Laptop Ekran Değişimi](https://bilgisayarservisi.site/laptop-ekran-degisimi.html)
+- [Format & Windows Kurulumu](https://bilgisayarservisi.site/format-windows-kurulumu.html)
+- [Anakart Tamiri](https://bilgisayarservisi.site/anakart-tamiri.html)
+- [Veri Kurtarma](https://bilgisayarservisi.site/veri-kurtarma.html)
+- [Fan Temizliği & Bakım](https://bilgisayarservisi.site/laptop-fan-temizligi-bakim.html)
+- [SSD & RAM Yükseltme](https://bilgisayarservisi.site/ssd-ram-yukseltme.html)
+
+Not: Apple / MacBook cihazlara servis verilmemektedir.
+
 ## Öne Çıkan Bilgiler
 - İlk teşhis (ön inceleme) ücretsizdir.
 - Ortalama teşhis süresi 30 dakikadır.
