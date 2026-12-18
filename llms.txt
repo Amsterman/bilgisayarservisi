@@ -11,14 +11,11 @@
 - Virüs ve zararlı yazılım temizliği
 - Oyuncu bilgisayarı bakımı ve performans artırma
 - Kurumsal IT destek / periyodik bakım anlaşmaları
-- Web sitesi kurulumu/güncellemesi ve sosyal medya hesap yönetimi
-- Google Ads reklam kampanyaları ve Google Haritalar/İşletme Profili (Harita SEO) yönetimi
 
 ## Çözümler (senaryo bazlı gruplama)
 - Acil Arıza Çözümü: masaüstü/laptop tamiri, anakart onarımı, format & yazılım, virüs temizliği, oyuncu PC bakımı
 - Veri Kaybı Çözümü: HDD/SSD veri kurtarma
 - Kurumsal Bakım Çözümü: kurumsal IT destek / periyodik bakım anlaşmaları
-- Dijital Görünürlük Çözümü: web sitesi & sosyal medya yönetimi, Google Ads ve Harita SEO yönetimi
 
 ## Hizmet Bölgesi
 Ana atölye Kadıköy, Eğitim Mahallesi'nde. Kadıköy'ün şu mahallelerine hizmet verilir: Eğitim, Moda, Caferağa, Osmanağa, Rasimpaşa, Göztepe, Erenköy, Suadiye, Fenerbahçe, Kozyatağı, Bostancı.
