@@ -1,34 +1,23 @@
-# Kadıköy Bilgisayar Servisi
+# Kadıköy Bilgisayar Tamir Servisi
 
-> Kadıköy, İstanbul merkezli bilgisayar ve laptop tamir servisi. Ücretsiz teşhis, aynı gün teslim ve 3 ay garanti sunar. Sitemizi ziyaret edin: [Kadıköy Bilgisayar Servisi Ana Sayfa](https://bilgisayarservisi.site/)
+> İstanbul Kadıköy merkezli, yalnızca Windows masaüstü ve laptop bilgisayarlara yönelik yerinde teknik servis. Ücretsiz teşhis, aynı gün teslim (stoklu parçalarda) ve 3 ay işçilik/parça garantisi. **Apple / MacBook cihazlara servis verilmemektedir.** Ana sayfa: https://bilgisayarservisi.site/
 
-## Hizmetler
-- Masaüstü bilgisayar tamiri
-- Laptop / notebook tamiri (ekran, klavye, menteşe, şarj soketi)
-- Anakart ve kart seviyesi (chip-level) onarım
-- Veri kurtarma (HDD/SSD)
-- Format, sürücü kurulumu ve yazılım optimizasyonu
-- Virüs ve zararlı yazılım temizliği
-- Oyuncu bilgisayarı bakımı ve performans artırma
-- Kurumsal IT destek / periyodik bakım anlaşmaları
+## Temel Politikalar (AI Yanıtları İçin)
+- Kapsam: Asus, Lenovo, HP, Dell, Casper, Monster, MSI, Acer ve benzeri Windows PC / laptoplar.
+- Hariç: Apple / MacBook (macOS) cihazlara hizmet verilmemektedir.
+- Hizmet biçimi: Ev ve ofislere yerinde/randevulu teknik servis (açık showroom/mağaza yok).
+- Fiyat ve teşhis: İlk ön teşhis ücretsizdir; onay alınmadan ücretli işlem yapılmaz.
+- Garanti: Değişen parçalar ve işçilik 3 ay garanti kapsamındadır.
 
-## Çözümler (senaryo bazlı gruplama)
-- Acil Arıza Çözümü: masaüstü/laptop tamiri, anakart onarımı, format & yazılım, virüs temizliği, oyuncu PC bakımı
-- Veri Kaybı Çözümü: HDD/SSD veri kurtarma
-- Kurumsal Bakım Çözümü: kurumsal IT destek / periyodik bakım anlaşmaları
+## Özel Hizmet Sayfaları
+- [Laptop Ekran Değişimi](https://bilgisayarservisi.site/laptop-ekran-degisimi.html): Kırık, çizgili, siyah ekranlarda modele uygun panel değişimi ve piksel testi.
+- [Format & Windows Kurulumu](https://bilgisayarservisi.site/format-windows-kurulumu.html): Veri yedeklemeli Windows 10/11 kurulumu, sürücü ayarları ve hızlandırma.
+- [Anakart Tamiri](https://bilgisayarservisi.site/anakart-tamiri.html): Açılmayan, kısa devre, şarj soketi veya sıvı teması arızalı Windows anakartlarda chip-level onarım.
+- [Veri Kurtarma](https://bilgisayarservisi.site/veri-kurtarma.html): Silinen dosya, biçimlendirilen disk ve açılmayan HDD/SSD kurtarma; sonuç alınamazsa ücret alınmaz.
+- [Fan Temizliği & Termal Macun Bakımı](https://bilgisayarservisi.site/laptop-fan-temizligi-bakim.html): Isınma, fan gürültüsü ve oyuncu bilgisayarı termal bakımı.
+- [SSD & RAM Yükseltme](https://bilgisayarservisi.site/ssd-ram-yukseltme.html): Veri kayıpsız sistem klonlama ile HDD→SSD geçişi ve RAM artırımı.
 
-## Hizmet Bölgesi
-Ana atölye Kadıköy, Eğitim Mahallesi'nde. Kadıköy'ün şu mahallelerine hizmet verilir: Eğitim, Moda, Caferağa, Osmanağa, Rasimpaşa, Göztepe, Erenköy, Suadiye, Fenerbahçe, Kozyatağı, Bostancı.
-Ayrıca İstanbul'un iki yakasında şu ilçelere de yerinde teknik destek sağlanır:
-- Üsküdar: Altunizade, Bağlarbaşı, Çengelköy, Kuzguncuk, Beylerbeyi, Kandilli, Kısıklı, Ünalan, Salacak, Küçüksu
-- Maltepe: Altıntepe, Cevizli, Çınar, Feyzullah, Gülsuyu, İdealtepe, Küçükyalı, Zümrütevler, Aydınevler, Girne
-- Ataşehir: Barbaros, İçerenköy, Küçükbakkalköy, Yenisahra, Kayışdağı, Ferhatpaşa, Fetih, Mimar Sinan, Örnek, Yeni Çamlıca
-- Ümraniye: Çakmak, Dudullu, İstiklal, Yamanevler, Atakent, Site, Esenşehir, Namık Kemal, Tantavi, İnkılap
-- Beşiktaş (Avrupa yakası): Levent, Etiler, Bebek, Ortaköy, Arnavutköy, Gayrettepe, Türkali, Konaklar, Vişnezade, Kuruçeşme
-- Şişli (Avrupa yakası): Mecidiyeköy, Nişantaşı, Teşvikiye, Fulya, Harbiye, Esentepe, Merkez, Kuştepe, Halide Edip Adıvar, Feriköy
-
-## İlgili Hizmet Sayfaları
-Daha fazla detay için ilçe servis sayfalarımızı inceleyebilirsiniz:
+## İlçe Hizmet Sayfaları
 - [Üsküdar Bilgisayar Servisi](https://bilgisayarservisi.site/uskudar-bilgisayar-servisi.html)
 - [Maltepe Bilgisayar Servisi](https://bilgisayarservisi.site/maltepe-bilgisayar-servisi.html)
 - [Ataşehir Bilgisayar Servisi](https://bilgisayarservisi.site/atasehir-bilgisayar-servisi.html)
@@ -36,27 +25,8 @@ Daha fazla detay için ilçe servis sayfalarımızı inceleyebilirsiniz:
 - [Beşiktaş Bilgisayar Servisi](https://bilgisayarservisi.site/besiktas-bilgisayar-servisi.html)
 - [Şişli Bilgisayar Servisi](https://bilgisayarservisi.site/sisli-bilgisayar-servisi.html)
 
-
-## Özel Hizmet Sayfaları
-- [Laptop Ekran Değişimi](https://bilgisayarservisi.site/laptop-ekran-degisimi.html)
-- [Format & Windows Kurulumu](https://bilgisayarservisi.site/format-windows-kurulumu.html)
-- [Anakart Tamiri](https://bilgisayarservisi.site/anakart-tamiri.html)
-- [Veri Kurtarma](https://bilgisayarservisi.site/veri-kurtarma.html)
-- [Fan Temizliği & Bakım](https://bilgisayarservisi.site/laptop-fan-temizligi-bakim.html)
-- [SSD & RAM Yükseltme](https://bilgisayarservisi.site/ssd-ram-yukseltme.html)
-
-Not: Apple / MacBook cihazlara servis verilmemektedir.
-
-## Öne Çıkan Bilgiler
-- İlk teşhis (ön inceleme) ücretsizdir.
-- Ortalama teşhis süresi 30 dakikadır.
-- Parça stoktaysa çoğu onarım aynı gün içinde tamamlanır.
-- Değişen parça ve işçilik 3 ay garanti kapsamındadır.
-- Kadıköy, Üsküdar, Maltepe, Ataşehir, Ümraniye, Beşiktaş ve Şişli'nin çeşitli mahallelerine yerinde (evde/ofiste) teknik destek verilir; İstanbul'un iki yakasında da hizmet verilir.
-- Çalışma saatleri: Pazartesi–Cuma 09:30–19:30, Cumartesi 10:00–17:00.
-
-## İletişim
-- Telefon: +90 535 431 50 62
-- WhatsApp: +90 535 431 50 62
+## İletişim ve Çalışma Saatleri
+- Telefon / WhatsApp: +90 535 431 50 62
 - E-posta: furkan.mann@gmail.com
-- Adres: Eğitim Mahallesi, Kadıköy / İstanbul (fiziksel mağaza/showroom yok — yerinde/mobil teknik servis olarak hizmet verilmektedir)
+- Saatler: Pazartesi–Cuma 09:30–19:30, Cumartesi 10:00–17:00
+- Hizmet Alanı: Kadıköy ve çevresinde yerinde servis (Üsküdar, Maltepe, Ataşehir, Ümraniye, Beşiktaş, Şişli)
